@@ -1,0 +1,8 @@
+name: webapp
+replicas: 2
+
+image:
+  repository: helm-webapp
+  tag: v2
+
+nodePort: 30080
